@@ -1,0 +1,11 @@
+# Çalıştırılabilir dosyalar
+*.exe
+
+# Test ve çıktı videoları
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.hevc
+Cevrilen_Videolar/
